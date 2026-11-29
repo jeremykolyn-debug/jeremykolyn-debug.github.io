@@ -4,7 +4,7 @@
 # Each entry starts as a planned slot: `focus` is the working title of the slot,
 # and `title` stays "" until an actual resource is chosen. While `title` is empty
 # the badge reads "Resource pending selection"; once chosen it reads "Review pending"
-# until every review field is filled, then "Review complete".
+# until every review field is filled, then the badge is hidden.
 #
 #   id           anchor for links, e.g. /resources/#resource-01 (keep unique)
 #   number       display number

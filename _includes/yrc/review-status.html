@@ -1,4 +1,4 @@
-{%- comment -%} "Review complete" only once every review field of the resource is filled in. {%- endcomment -%}
+{%- comment -%} Pending badge while any review field is empty; no badge once every field is filled in. {%- endcomment -%}
 {%- assign _rs = include.resource -%}
 {%- assign _done = true -%}
 {%- assign _rfields = "title,author,publisher,year,type,audience,url,summary,usefulness,strengths,limitations,credibility,citation,perspective" | split: "," -%}
@@ -10,7 +10,6 @@
 {%- if _chosen == "" -%}
 <span class="badge badge--pending">{% include yrc/icon.html name="clock" %}Resource pending selection</span>
 {%- elsif _done -%}
-<span class="badge badge--done">{% include yrc/icon.html name="check" %}Review complete</span>
 {%- else -%}
 <span class="badge badge--pending">{% include yrc/icon.html name="clock" %}Review pending</span>
 {%- endif -%}
