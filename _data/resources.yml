@@ -16,7 +16,6 @@
 #   publisher    publisher or publishing organization
 #   year         publication year
 #   type         e.g. Article, Video, Interactive tool, Organization
-#                (type filter buttons appear automatically once 2+ types exist)
 #   audience     who the selected resource itself is written for
 #   url          full https:// link — leave "" until confirmed; the button stays disabled
 #                (also shown as the "Resource link" field)
