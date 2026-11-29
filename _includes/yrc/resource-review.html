@@ -48,10 +48,13 @@
       <p class="review__aside"><a href="{{ '/evaluating-sources/' | relative_url }}">See the six criteria used to evaluate sources</a></p>
     </section>
 
+    {%- assign _cite = r.citation | strip %}
+    {%- if _cite != "" %}
     <section class="review__block review__cite" aria-labelledby="{{ r.id }}-cite">
       <h4 id="{{ r.id }}-cite" class="review__label"><span class="review__chip">{% include yrc/icon.html name="file" %}</span>Citation</h4>
-      {% include yrc/field.html value=r.citation placeholder="[Full reference for this resource]" label="Citation" lines=1 variant="compact" %}
+      <div class="prose">{{ _cite | markdownify }}</div>
     </section>
+    {%- endif %}
 
     <section class="review__perspective on-dark" aria-labelledby="{{ r.id }}-view">
       <span class="review__quote">{% include yrc/icon.html name="quote" %}</span>

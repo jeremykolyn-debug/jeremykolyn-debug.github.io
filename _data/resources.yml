@@ -26,7 +26,7 @@
 #   strengths    Strengths                          (a bullet list works well)
 #   limitations  Limitations
 #   credibility  Credibility assessment
-#   citation     Citation (wrap the link in <…> to make it clickable)
+#   citation     Citation, optional; the section is hidden while "" (wrap the link in <…> to make it clickable)
 #   perspective  My critical perspective
 #
 # Multi-paragraph example:
@@ -73,21 +73,34 @@
   number: "02"
   focus: "Teaching About the Holocaust"
   for: educators
-  title: ""
-  author: ""
-  publisher: ""
-  year: ""
-  type: ""
-  audience: ""
-  url: ""
-  teaser: ""
-  summary: ""
-  usefulness: ""
-  strengths: ""
-  limitations: ""
-  credibility: ""
+  title: "Teaching Hard History Amid Contemporary Challenges: Inquiry Pedagogies for Impactful Holocaust Education"
+  author: "Danielle Butville et al."
+  publisher: "LEARNing Landscapes"
+  year: "2026"
+  type: "Academic journal article"
+  audience: "Educators and teacher candidates"
+  url: "https://doi.org/10.36510/learnland.vi30.1164"
+  teaser: "Discover how inquiry-based learning can encourage student engagement, critical thinking, and historical empathy when teaching the Holocaust."
+  summary: |
+    This paper discusses the experiences of 4 teachers, following a professional development training about using inquiry based learning to teach the Holocaust. Butville et al (2026) analyse how teachers overcome issues relating to the school syllabus, political views and the controversial nature of teaching about the Holocaust. As well as delivering content, teachers prompted students to explore, analyse and consider different viewpoints on history. This article highlights how inquiry based learning can enable students to become more independent and develop their analytical skills. It can also allow students to effectively engage with challenging historical topics.
+  usefulness: |
+    This article offers teachers further ideas to expand upon the teaching of the Holocaust beyond basic factual knowledge. Teachers can utilise enquiry methods with students to allow them to investigate and enhance their knowledge, using historical sources. Furthermore, this may also support teachers in predicting potential issues which may arise in lesson planning. I think that this is a highly effective method of teaching; as well as enabling students to take control of their learning, it also enables teachers to maintain both the factual information and appropriate level of care in relation to the Holocaust.
+  strengths: |
+    - Topics around the Holocaust are specifically discussed.
+    - Includes the insights of 4 secondary teachers.
+    - Shows examples of inquiry-based methods.
+    - Stresses pupil-led learning and history understanding.
+    - Recognises teaching, political and personal issues.
+  limitations: |
+    - Only 4 teachers were analysed within this article.
+    - As these teachers all reside in America, it is not immediately transferable to Canadian schools.
+    - Much within the article is based upon teachers’ accounts and analysis.
+    - No independent evaluation of how successful inquiry-based methods are with a wide number of pupils was undertaken.
+  credibility: |
+    The article has been produced for LEARNing Landscapes – a recognised, peer-reviewed educational journal. Authors are a mix of educational academics and teachers who have pertinent experiences. Teaching examples are used within the article alongside academic sources. As it is a recently published article, it is highly relevant to current issues faced within Holocaust education. The authors effectively convey both their aims and target audience for the article. Furthermore, the detailed list of referenced work enables the reader to investigate and assess for themselves the academic basis upon which the authors’ points are constructed.
   citation: ""
-  perspective: ""
+  perspective: |
+    Within the article by Butville et al (2026), student-led learning was an area that I felt was highly relevant. Although a teacher-led approach can successfully transfer knowledge on the Holocaust, students are often not given the chance to explore and further understand this topic. Teachers can therefore implement an inquiry based approach so that students can identify their own lines of inquiry, analyse real sources and appreciate the personal experiences of those who lived through the Holocaust. Whilst promoting student led learning, teachers must also provide suitable levels of direction. As the Holocaust is a highly emotive and complex topic, students could misinterpret information, draw incorrect parallels or even encounter inaccurate information if unsupervised. Therefore, teachers need to continue to play a key role in directing students’ learning. In addition, this article highlights the experiences of just four teachers and all had attended the same training. Consequently, although it does emphasise the advantages of inquiry based learning, it does not definitively prove that such an approach will be effective in all school settings. Despite this, I feel that the article does highlight that teaching about the Holocaust should involve more than simply students acquiring knowledge about this period in time. Students should be prompted to analyse history and appreciate the personal element of historical occurrences and then relate these to current times.
 
 - id: resource-03
   number: "03"
