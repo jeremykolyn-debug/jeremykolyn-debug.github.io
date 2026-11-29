@@ -1,7 +1,7 @@
 {%- comment -%} "Review complete" only once every review field of the resource is filled in. {%- endcomment -%}
 {%- assign _rs = include.resource -%}
 {%- assign _done = true -%}
-{%- assign _rfields = "title,publisher,type,audience,summary,usefulness,strengths,limitations,credibility,perspective" | split: "," -%}
+{%- assign _rfields = "title,author,publisher,year,type,audience,url,summary,usefulness,strengths,limitations,credibility,citation,perspective" | split: "," -%}
 {%- for _f in _rfields -%}
   {%- assign _x = _rs[_f] | strip -%}
   {%- if _x == "" -%}{%- assign _done = false -%}{%- endif -%}

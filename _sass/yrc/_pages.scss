@@ -315,7 +315,11 @@
   text-transform: uppercase;
   color: var(--text-muted);
 }
-.review__meta dd { margin: 0; font-size: 0.9375rem; font-weight: 500; }
+.review__meta dd { margin: 0; font-size: 0.9375rem; font-weight: 500; overflow-wrap: anywhere; }
+@media (min-width: 600px) {
+  .review__meta-wide { grid-column: 1 / -1; }
+}
+.review__cite .prose p { padding-left: 2em; text-indent: -2em; overflow-wrap: anywhere; }
 .review__access { align-self: start; }
 
 .review__body { display: grid; gap: 2rem; padding: clamp(1.5rem, 3vw, 2.25rem); }

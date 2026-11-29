@@ -12,17 +12,21 @@
 #   for          planned audience: educators, students, or both
 #                (drives the "For educators / For students" lists on the library page)
 #   title        name of the selected resource — leave "" until chosen
-#   publisher    author or publishing organization
+#   author       author(s) of the resource
+#   publisher    publisher or publishing organization
+#   year         publication year
 #   type         e.g. Article, Video, Interactive tool, Organization
 #                (type filter buttons appear automatically once 2+ types exist)
 #   audience     who the selected resource itself is written for
 #   url          full https:// link — leave "" until confirmed; the button stays disabled
+#                (also shown as the "Resource link" field)
 #   teaser       one sentence for the summary cards
 #   summary      What is this resource?            (Markdown allowed)
 #   usefulness   Why might it be useful?
 #   strengths    Strengths                          (a bullet list works well)
 #   limitations  Limitations
 #   credibility  Credibility assessment
+#   citation     Citation (wrap the link in <…> to make it clickable)
 #   perspective  My critical perspective
 #
 # Multi-paragraph example:
@@ -35,17 +39,33 @@
   number: "01"
   focus: "Introducing Difficult Historical Topics"
   for: educators
-  title: ""
-  publisher: ""
-  type: ""
-  audience: ""
-  url: ""
+  title: "What Do We Know About Teacher Education for Difficult Topics? A Systematic Review"
+  author: "Logan Rutten and Danielle Butville"
+  publisher: "Oxford Review of Education"
+  year: "2026 (first published online in 2025)"
+  type: "Academic journal article – systematic literature review"
+  audience: "Educators and teacher candidates"
+  url: "https://doi.org/10.1080/03054985.2025.2511732"
   teaser: ""
-  summary: ""
-  usefulness: ""
-  strengths: ""
-  limitations: ""
-  credibility: ""
+  summary: |
+    This paper analyses the ways in which teachers can be supported to address challenging and/or controversial issues. Rutten and Butville (2026) perform a systematic analysis of eleven studies looking at various methods of supporting teachers to teach about challenging issues. Issues that can be particularly challenging to teach include those relating to history (for example; genocide). The authors note that there is currently no homogeneity in both teaching and underlying theoretical approaches to support teachers around these issues. Further research and improved collaboration are suggested as ways to enhance the support provided to teachers for them to appropriately and effectively address challenging issues.
+  usefulness: |
+    This can be a helpful tool for teachers who are unsure of how they should teach certain topics. Teachers can analyse their own suitability and then identify ways that they can use to affect students’ learning. When learning about the Holocaust for instance, teachers can think about their students’ prior knowledge, predict student emotions and set out aims for students’ learning. Furthermore, the piece emphasises the value of teachers engaging in professional learning so that they can successfully manage areas which they may feel uneasy about.
+  strengths: |
+    - Broad scope on challenging issues.
+    - Findings from 11 pieces of research are analysed.
+    - Concerned with teachers’ training.
+    - Recognises areas where current educational research is lacking.
+    - Easily accessible.
+  limitations: |
+    - The research often centres on American trainee teachers.
+    - The article is largely concerned with teacher training, not student achievement.
+    - It fails to offer a detailed, all-inclusive approach to teaching challenging issues.
+    - A limited number of studies were analysed so conclusions cannot be widely applied.
+  credibility: |
+    This source can be trusted as it has been produced by education researchers associated with universities and was published within a recognised educational journal (Oxford Review of Education). It includes a detailed review of previous research and is also up-to-date. The author(s) are explicit about the nature of their research and who they aim to educate. There are also citations and details of the research methods so that individuals can further explore and assess the research used to inform this source.
+  citation: |
+    Rutten, L., & Butville, D. (2026). What do we know about teacher education for difficult topics? A systematic review. Oxford Review of Education, 52(4), 521–538. <https://doi.org/10.1080/03054985.2025.2511732>
   perspective: ""
 
 - id: resource-02
@@ -53,7 +73,9 @@
   focus: "Teaching About the Holocaust"
   for: educators
   title: ""
+  author: ""
   publisher: ""
+  year: ""
   type: ""
   audience: ""
   url: ""
@@ -63,6 +85,7 @@
   strengths: ""
   limitations: ""
   credibility: ""
+  citation: ""
   perspective: ""
 
 - id: resource-03
@@ -70,7 +93,9 @@
   focus: "Student Learning Resources"
   for: students
   title: ""
+  author: ""
   publisher: ""
+  year: ""
   type: ""
   audience: ""
   url: ""
@@ -80,6 +105,7 @@
   strengths: ""
   limitations: ""
   credibility: ""
+  citation: ""
   perspective: ""
 
 - id: resource-04
@@ -87,7 +113,9 @@
   focus: "Facilitating Classroom Discussion"
   for: educators
   title: ""
+  author: ""
   publisher: ""
+  year: ""
   type: ""
   audience: ""
   url: ""
@@ -97,6 +125,7 @@
   strengths: ""
   limitations: ""
   credibility: ""
+  citation: ""
   perspective: ""
 
 - id: resource-05
@@ -104,7 +133,9 @@
   focus: "Reflection and Historical Understanding"
   for: both
   title: ""
+  author: ""
   publisher: ""
+  year: ""
   type: ""
   audience: ""
   url: ""
@@ -114,4 +145,5 @@
   strengths: ""
   limitations: ""
   credibility: ""
+  citation: ""
   perspective: ""
