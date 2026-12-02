@@ -1,8 +1,11 @@
 # Exploring Difficult Histories page (/explore/) — your original commentary.
 # Each chapter also powers one "Theme" card on the home page.
 # Leave a field as "" to show its placeholder. Use `|` for multiple paragraphs.
+# related_resources: a list of resource ids, or entries with `id` and `text`
+# (the text is shown as the link to that resource).
 
-intro: ""                   # ~100–150 words introducing the topic guide
+intro: |
+  This topic guide discusses how teachers and students can explore challenging areas of history so that students can both analyse and reflect upon relevant historical issues. Divided into three key areas, the guide centres around the Holocaust. Firstly it investigates the difficulties of analysing challenging history and then suggests ways that teachers can use inquiry based learning to effectively engage students in such topics. Secondly, it analyses why it is essential to understand the Holocaust in relation to its historical background, supported by sound evidence and personal experience. Finally, it looks at how students can further their historical knowledge by participating in discussions, empathising with the past and reflecting critically. Unique commentary, as well as practical examples, are provided. Reflection points and additional resources are also included. Alongside investigating the best practice for analysing and studying challenging history, this guide prompts teachers and students to recognise the significance of studying such issues in our current society.
 
 chapters:
   - id: section-01          # anchor: /explore/#section-01 (keep unique)
@@ -10,39 +13,62 @@ chapters:
     icon: compass           # see _includes/yrc/icon.html for names
     title: "Teaching Sensitive Histories"   # section subheading
     summary: "Considering how difficult historical subjects can be introduced and discussed in educational settings."   # used on the home page theme card
-    commentary: ""          # ~150–250 words of original discussion
-    image: ""               # optional, e.g. /assets/images/section-01.jpg
+    commentary: |
+      Teachers face a complex task in presenting history both effectively and sensitively. Although areas of history such as genocide, slavery and colonisation can often prove more challenging to teach, I would argue it is not beneficial to avoid them as students may miss out on important aspects of history, and how this continues to influence modern day life. It is important that teachers are well prepared to teach more sensitive areas of history (Rutten and Butville, 2026). In my opinion, even though teachers need to have a good base of historical knowledge, they should also make an effort to learn what is already known by students, and subsequently learn about each student’s background and how this may influence potential emotional reactions. Teachers can implement an inquiry based method of learning. As highlighted by Butville et al (2026), students can be encouraged to generate their own questions and then research historical sources to further develop their knowledge. Therefore, students are not simply passive learners and can take more control of their education. Nevertheless, alongside independent learning, students still require suitable teacher supervision. Students researching sensitive areas may access incorrect, upsetting or unsubstantiated information. Thus, it is important that teachers supply students with reliable sources and facilitate a space for discussion so that students can share their research. Overall, I do not think that teachers should try to completely remove students’ feelings of uneasiness when studying sensitive history. Rather, teachers should create a conducive educational setting within which students can appropriately and effectively interact with, and learn about, more sensitive elements of history.
+    image: ""               # optional, e.g. /assets/images/section-01.jpg (nothing is shown while "")
     image_alt: ""
     image_caption: ""
-    example_title: ""
-    example: ""             # a real-world example
-    reflection_question: ""
-    related_resources: []   # resource ids, e.g. [resource-01, resource-04]
+    example_title: "Developing Historical Inquiry Skills"
+    example: |
+      Farrell Kelly, an 8th grade humanities teacher, adapted his teaching methods in order to implement inquiry based learning (Butville et al, 2026). Firstly, he taught students how to critically analyse history by providing a bank of set questions for investigation. Students then were encouraged to formulate their own. Having done so, they moved on to investigate the Holocaust. It is clear that teachers can effectively prepare learners for challenging areas of history by facilitating the progressive building of students’ historical analysis skills.
+    reflection_question: |
+      Should educators avoid historical topics because they may make students uncomfortable? Or can engaging with difficult material provide valuable learning opportunities? How should educators balance these opposing views?
+    related_resources:
+      - id: resource-01
+        text: "Resource 01: Introducing Difficult Historical Topics - Rutten and Butville (2026)."
+      - id: resource-02
+        text: "Resource 02: Teaching About the Holocaust - Butville et al. (2026)."
 
   - id: section-02
     number: "02"
     icon: book
     title: "Understanding the Holocaust"
     summary: "Exploring resources that support historically grounded and age-appropriate learning about the Holocaust."
-    commentary: ""
+    commentary: |
+      Learning about challenging aspects of history is important for students. Throughout 1933-45, Nazi Germany and its allies carried out a programme of state sponsored antisemitism and eventually murdered around six million Jews. In addition to the Jewish community, a number of other groups were also discriminated against and murdered by the Nazis, approximately three million other “non-desirables&quot; were killed. Students need to analyse the background factors which allowed Nazi Germany to carry out such extreme actions. Alongside analysing issues relating to the Second World War, students should investigate how antisemitism was formed and developed. They should also consider the effects of Nazi discriminatory laws, propaganda and the slow segregation of Jews within society. Teaching about the Holocaust should not solely involve students analysing statistics. Although statistics are useful for identifying the extent of Nazi Germany’s horrific behaviour, they may fail to effectively convey the personal impact of these actions. Materials such as The Holocaust Explained allow students to access a variety of sources including; documents, images and oral evidence. As a teacher I believe it is essential to emphasise the human element of past peoples. Alongside recognising Jews as victims of Nazi persecution, students should appreciate the wider aspects of Jewish life, culture and society. Overall, studying the Holocaust allows students to further enhance their historical knowledge and to analyse and evaluate the impacts of antisemitism, discrimination and prejudice.
     image: ""
     image_alt: ""
     image_caption: ""
-    example_title: ""
-    example: ""
-    reflection_question: ""
-    related_resources: []
+    example_title: "Understanding the Holocaust Through Personal Experiences"
+    example: |
+      Melissa Kreider, an 8th grade teacher, emphasised the importance of using authentic and historical sources in her teaching on the Holocaust (Butville et al., 2026). Students analysed a range of real sources, including Anne Frank’s diary, testimonies and films. Students were also able to explore historical issues themselves. Therefore, this highlights the value of authentic sources and how they can aid a student’s knowledge about the experiences of Holocaust victims, as opposed to just using books, data and fictional sources.
+    reflection_question: |
+      How might learning about the personal experiences of Holocaust survivors change your understanding of the Holocaust compared to learning exclusively through historical facts and statistics?
+    related_resources:
+      - id: resource-02
+        text: "Resource 02: Teaching About the Holocaust – Butville et al. (2026)."
+      - id: resource-03
+        text: "Resource 03: Student Learning Resources – The Holocaust Explained."
+      - id: resource-05
+        text: "Resource 05: Reflection and Historical Understanding – Karn (2023)."
 
   - id: section-03
     number: "03"
     icon: message
     title: "Reflection and Classroom Discussion"
     summary: "Considering how educators and students can engage in meaningful discussion about challenging historical subjects."
-    commentary: ""
+    commentary: |
+      Students should continue to reflect on historically challenging themes having learnt relevant information. Reflection and discussion are incredibly important within a history classroom, so that students can analyse and reflect upon historical events. Al-Adeimi and Baumann (2025) highlight the ways in which teachers can facilitate discussions. Teachers can do this by posing probing questions, allowing students to articulate their viewpoints and providing students with the chance to explore alternative views. Although it is important to create student discussion, teachers should avoid adopting a ‘hands off’ approach when students make false or prejudiced historical claims. Reflection also includes historical empathy as well as intellectual empathy. Students should also show emotional empathy in relation to the past (Karn, 2023). During the teaching of the Holocaust for example, it is important to prompt students to appreciate the experiences of those who lived through this period. Students must also recognise that they are unable to fully understand another person’s experience. Discussions should also be inclusive. Students can sometimes lack confidence in voicing their opinions, and are often more reluctant to do so when the discussion relates to controversial issues. Therefore, offering students the choice to reflect in written form or to discuss in a smaller group can enable all students to effectively engage in reflection. Overall, I think that reflection facilitates students to not only analyse historical events but also to assess their continued relevance. Students can then apply their historical knowledge to further shape their current world outlook.
     image: ""
     image_alt: ""
     image_caption: ""
-    example_title: ""
-    example: ""
-    reflection_question: ""
-    related_resources: []
+    example_title: "Balancing Student Voice and Educator Guidance"
+    example: |
+      Al-Adeimi and Baumann (2025) explored a discussion around the old name of Washington’s NFL team and its negative connotations towards Native Americans. An instructor gave background information to a student which helped them to recognise why this language is unacceptable. After this, the instructor posed further questions to the student so that they could continue analysing. Although this example is not related to Holocaust teaching, it highlights the way in which instructors can give useful background knowledge to students and also continue to engage and prompt them to analyse information.
+    reflection_question: |
+      How can we attempt to understand the experiences and perspectives of historical individuals without assuming that we know exactly how they felt? Why is historical evidence important in developing empathy?
+    related_resources:
+      - id: resource-04
+        text: "Resource 04: Facilitating Classroom Discussion – Al-Adeimi and Baumann (2025)."
+      - id: resource-05
+        text: "Resource 05: Reflection and Historical Understanding – Karn (2023)."

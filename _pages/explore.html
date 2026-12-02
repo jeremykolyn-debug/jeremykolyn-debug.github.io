@@ -63,12 +63,13 @@ progress: true
         <h3 class="related__title">Related resources</h3>
         {%- if ch.related_resources and ch.related_resources.size > 0 %}
         <ul class="related__list">
-          {%- for rid in ch.related_resources %}
+          {%- for item in ch.related_resources %}
+          {%- assign rid = item.id | default: item %}
           {%- assign rr = site.data.resources | where: "id", rid | first %}
           {%- if rr %}
           <li class="card card--link related__item">
             {% include yrc/icon.html name="book" %}
-            <a class="card__link" href="{{ '/resources/' | relative_url }}#{{ rr.id }}">Resource {{ rr.number }}: {% include yrc/text.html value=rr.focus placeholder="[Resource focus]" %}</a>
+            <a class="card__link" href="{{ '/resources/' | relative_url }}#{{ rr.id }}">{% if item.text %}{{ item.text | escape }}{% else %}Resource {{ rr.number }}: {% include yrc/text.html value=rr.focus placeholder="[Resource focus]" %}{% endif %}</a>
           </li>
           {%- endif %}
           {%- endfor %}
