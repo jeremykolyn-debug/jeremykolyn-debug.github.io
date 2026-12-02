@@ -7,8 +7,14 @@
       <h3 id="{{ r.id }}-title" class="review__title"><span class="sr-only">Resource {{ r.number }}: </span>{% include yrc/text.html value=r.focus placeholder="[Resource focus]" %}</h3>
       <dl class="review__meta">
         <div class="review__meta-wide"><dt>Selected resource</dt><dd>{% include yrc/text.html value=r.title placeholder="[Resource title]" %}</dd></div>
+        {%- assign _au = r.author | strip %}
+        {%- assign _pub = r.publisher | strip %}
+        {%- if _au != "" and _au == _pub %}
+        <div><dt>Author / Publisher</dt><dd>{{ _au }}</dd></div>
+        {%- else %}
         <div><dt>Author</dt><dd>{% include yrc/text.html value=r.author placeholder="[Resource author]" %}</dd></div>
         <div><dt>Publisher</dt><dd>{% include yrc/text.html value=r.publisher placeholder="[Resource publisher]" %}</dd></div>
+        {%- endif %}
         <div><dt>Publication year</dt><dd>{% include yrc/text.html value=r.year placeholder="[Publication year]" %}</dd></div>
         <div><dt>Type of resource</dt><dd>{% include yrc/text.html value=r.type placeholder="[Article, video, interactive tool, organization…]" %}</dd></div>
         <div><dt>Intended audience</dt><dd>{% include yrc/text.html value=r.audience placeholder="[Intended audience]" %}</dd></div>

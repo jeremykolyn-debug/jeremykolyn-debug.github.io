@@ -14,6 +14,7 @@
 #   title        name of the selected resource — leave "" until chosen
 #   author       author(s) of the resource
 #   publisher    publisher or publishing organization
+#                (when author and publisher are identical, one "Author / Publisher" row is shown)
 #   year         publication year
 #   type         e.g. Article, Video, Interactive tool, Organization
 #   audience     who the selected resource itself is written for
@@ -106,21 +107,36 @@
   number: "03"
   focus: "Student Learning Resources"
   for: students
-  title: ""
-  author: ""
-  publisher: ""
-  year: ""
-  type: ""
-  audience: ""
-  url: ""
-  teaser: ""
-  summary: ""
-  usefulness: ""
-  strengths: ""
-  limitations: ""
-  credibility: ""
-  citation: ""
-  perspective: ""
+  title: "The Holocaust Explained"
+  author: "The Wiener Holocaust Library"
+  publisher: "The Wiener Holocaust Library"
+  year: "No date (website relaunched in 2020)"
+  type: "Educational website and digital historical archive"
+  audience: "Students aged 13–18"
+  url: "https://www.theholocaustexplained.org"
+  teaser: "Explore the history of the Holocaust through an accessible educational website that incorporates primary sources, survivor testimonies, and interactive learning materials."
+  summary: |
+    Holocaust Explained is an online source of education which has been produced to teach people about the Holocaust. Under the control of the Wiener Holocaust Library, the site divides sources of knowledge into nine distinct topics and as such, allows students to study and analyse many elements of the Holocaust at their own rhythm. Alongside this, there are images, original sources and witness accounts presented on the site to supplement a student’s learning. Primarily, the website targets students aged between 13 and 18. However, more complex information can also be accessed to further enhance one’s historical knowledge.
+  usefulness: |
+    This is a good and reliable source to use in relation to the study of the Holocaust. It includes various media so can be used to educate in a variety of ways. Survivors’ accounts allow students to gain insight into people’s experiences during the Holocaust. Teachers may utilise this site within inquiry based work as it can enable students to carry out their own research. In addition, it is freely available and thus can be used effectively in and out of school.
+  strengths: |
+    - Intended for secondary aged studnets.
+    - Includes real archive and eyewitness accounts.
+    - User-friendly and broken down into different themes.
+    - Encourages varied literacy skills via media.
+    - Fully free and does not need users to set up an account.
+  limitations: |
+    - Primarily created with reference to the British school curriculum.
+    - There are some potentially sensitive issues within the historical information provided.
+    - Further teacher support may be needed to allow for independent learning.
+    - Whilst informative, the web site does not provide an in-depth study of all areas relating to the Holocaust.
+    - This is an educational website and not a peer reviewed journal article.
+  credibility: |
+    The ‘Holocaust Explained’ site is run by the Wiener Holocaust Library; a recognised library which collates, and conducts research into and provides education about the Holocaust. Again, evidence is presented on the site to back up explanations of history. Despite there being no overall date of production for this site, the information is based upon recognised historical facts. The remit and target audience of this source are also explicitly defined. Lastly, the historical information can be cross-referenced with that from other respected bodies (for example the United States Holocaust Memorial Museum) so that its reliability can be analysed.
+  citation: |
+    Wiener Holocaust Library. (n.d.). The Holocaust explained. <https://www.theholocaustexplained.org/>
+  perspective: |
+    I think the ease with which young people can access ‘The Holocaust Explained’ is a particularly good feature of it. As opposed to many other educational sources, this source was created with secondary school students in mind, so students are able to educate themselves on the Holocaust without becoming lost in more ‘difficult’ terminology. Also, the addition of both images, archives and survivor accounts enables students to utilise different literacies when exploring history. In particular, I think that including survivor accounts is highly beneficial. Students can often find it difficult to relate to the ‘human’ elements that are often summarised in statistics regarding the Holocaust. Students can thus cultivate a better understanding of the emotional impact of past events by analysing survivors’ accounts. Despite this, issues may arise in students’ self-directed study of this source. Despite having been constructed for students between the ages of 13 and 18, there may still be aspects of this source which are upsetting. Teachers should therefore endeavour to create an environment within which students can raise queries and discuss their feelings and thoughts about this source. Moreover, although this source has been created with reference to the British curriculum, Canadian teachers may need to add information relating to Canada’s own history. Nonetheless, I feel that this source successfully promotes self-directed learning as it provides young people with an authentic and easily accessible means of investigating the Holocaust in and beyond the classroom.
 
 - id: resource-04
   number: "04"
