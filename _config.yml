@@ -20,7 +20,7 @@ direction                : # "ltr" (default), "rtl" # set the direction of the p
 title                    : "Teaching Difficult Histories" # shown in the header, footer and browser tab
 title_separator          : "-"
 subtitle                 : "Approaching the Holocaust and Sensitive Historical Topics in the Classroom"
-name                     : "Your Name"
+name                     : "Jeremy Kolyn"
 description              : "An educational resource centre for educators and students on introducing, teaching, and understanding difficult historical topics, with the Holocaust as its primary case study."
 url                      : "https://jeremykolyn-debug.github.io"
 baseurl                  : # the subpath of your site, e.g. "/blog"
@@ -114,7 +114,7 @@ analytics:
 
 # Site Author
 author:
-  name             : "Your Name"
+  name             : "Jeremy Kolyn"
   avatar           : # path of avatar image, e.g. "/assets/images/bio-photo.jpg"
   bio              : "Maintainer of this resource. Add a short academic bio here."
   location         : # "Your institution or city"
