@@ -42,7 +42,8 @@
     </div>
 
     <div class="footer-bottom">
-      <p>&copy; {{ site.time | date: "%Y" }} {% include yrc/text.html value=project.author placeholder="[Author name]" %}. {% include yrc/text.html value=project.licence placeholder="[Content licence to be added]" %}</p>
+      {%- assign _lic = project.licence | strip %}
+      <p>&copy; {{ site.time | date: "%Y" }} {% include yrc/text.html value=project.author placeholder="[Author name]" %}.{% if _lic != "" %} {{ _lic }}{% endif %}</p>
       <p>Built with Jekyll and GitHub Pages.</p>
     </div>
   </div>

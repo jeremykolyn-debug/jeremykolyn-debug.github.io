@@ -30,5 +30,5 @@ nav:
 project:
   author: "Jeremy Kolyn"
   course: "Adolescent Development and Health, ED/EDFE 1101"
-  licence: ""       # e.g. "Content licensed under CC BY 4.0"
+  licence: ""       # optional; nothing is shown while ""
   designation: "A student-created educational resource developed for a university course assignment."
