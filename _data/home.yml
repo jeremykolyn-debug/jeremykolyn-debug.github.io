@@ -13,7 +13,9 @@ why:
   heading: "Why This Matters"
   # Short website introduction shown above the full commentary
   lead: "Some historical subjects are especially difficult to introduce in the classroom. Events such as the Holocaust raise important questions about how educators present sensitive histories and how students engage with challenging material. This resource centre will explore approaches to teaching and learning about these subjects, with an emphasis on historical understanding, thoughtful discussion, and age-appropriate education."
-  body: ""          # ~150–200 words of fuller introductory commentary
+  # Introductory commentary
+  body: |
+    It is vital to analyse and understand both history and current society. Topics such as the Holocaust are particularly complex and controversial to teach and learn about. Despite this, students should not shy away from these subjects as they can still benefit from analysing and reflecting on them so as to further their knowledge, in both analysis and empathy. This resource centre promotes a reflective method of analysis and learning surrounding difficult history. With particular reference to the Holocaust, it does not just aim to give individuals information about history, but also to prompt people to think about how best to appropriately and effectively engage with difficult history. Teachers can benefit from the educational information and methods provided by this site to help them to design interesting and sensitive history lessons. Students can also utilise this resource to self-guide their historical research, assess the reliability of online sources and analyse and reflect on their learning. Therefore, this resource centre aims to prompt both teachers and students to examine the significance of analysing difficult history and recognise how insights into the past can affect and shape our current views and behaviours.
 
 # The two audience cards. `url` points to the matching list in the Resource Library.
 audiences:

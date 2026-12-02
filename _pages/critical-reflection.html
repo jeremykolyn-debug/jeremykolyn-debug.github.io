@@ -11,8 +11,12 @@ eyebrow: "Assignment component"
 lede: "A reflection accompanying the completed project. This page is written for instructors and is separate from the youth-facing resource."
 ---
 {%- assign rf = site.data.reflection -%}
+{%- comment -%} The "About this page" notice is hidden once every section has its text. {%- endcomment -%}
+{%- assign rf_pending = false -%}
+{%- for s in rf.sections -%}{%- assign _b = s.body | strip -%}{%- if _b == "" -%}{%- assign rf_pending = true -%}{%- endif -%}{%- endfor -%}
 <section class="section section--tight">
   <div class="container container--reading">
+    {%- if rf_pending %}
     <aside class="callout callout--info reflection-notice" aria-labelledby="reflection-notice">
       <span class="callout__icon">{% include yrc/icon.html name="info" %}</span>
       <div>
@@ -20,6 +24,7 @@ lede: "A reflection accompanying the completed project. This page is written for
         <p>{{ rf.notice }}</p>
       </div>
     </aside>
+    {%- endif %}
 
     {%- for s in rf.sections %}
     <section id="{{ s.id }}" class="reflection-section" aria-labelledby="{{ s.id }}-title">
